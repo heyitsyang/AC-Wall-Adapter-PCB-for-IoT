@@ -1,0 +1,23 @@
+# Safeguard: KiCad design files and fab outputs must never be published here.
+# They live in the private repo AC-Wall-Adapter-PCB-for-IoT-kicad (folder ..\kicad).
+*.kicad_pcb
+*.kicad_sch
+*.kicad_pro
+*.kicad_prl
+*.kicad_sym
+*.kicad_mod
+*-lib-table
+*.gbr
+*.gbl
+*.gtl
+*.gbo
+*.gto
+*.gbs
+*.gts
+*.gbp
+*.gtp
+*.gm1
+*.drl
+*.gbrjob
+*gerbers*/
+*gerbers*.zip
